@@ -1,0 +1,329 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.0.2">
+  <diagram name="Ishikawa Diagram - Migration Bottlenecks" id="ishikawa-migration">
+    <mxGraphModel dx="3128" dy="1760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="main-spine" value="" style="endArrow=block;html=1;strokeWidth=4;strokeColor=#000000;endFill=1;endSize=12;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="700" as="sourcePoint" />
+            <mxPoint x="1400" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="ПРОБЛЕМА:&#xa;&#xa;Узкие места при миграции&#xa;от файлового монолита к&#xa;микросервисной архитектуре&#xa;&#xa;Риски снижения&#xa;производительности и&#xa;доступности системы" id="problem-head">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6E6;strokeColor=#C62828;strokeWidth=3;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+            <mxGeometry x="1420" y="600" width="320" height="200" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="infra-bone" value="" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#1565C0;endFill=1;endSize=8;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="300" as="sourcePoint" />
+            <mxPoint x="900" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="1. ИНФРАСТРУКТУРА" id="infra-label">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=#E3F2FD;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#1565C0;" parent="1" vertex="1">
+            <mxGeometry x="360" y="245" width="200" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="infra-sub1" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1565C0;endFill=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="520" y="320" as="sourcePoint" />
+            <mxPoint x="620" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="Один физический сервер&#xa;(нет резервирования)" id="infra-cause1">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="350" y="300" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="infra-sub2" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1565C0;endFill=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="360" as="sourcePoint" />
+            <mxPoint x="660" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="Сервер в том же здании&#xa;(риск пожара, потопа)" id="infra-cause2">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="400" y="350" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="infra-sub3" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1565C0;endFill=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="600" y="400" as="sourcePoint" />
+            <mxPoint x="700" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="Windows Server 2022&#xa;(нет контейнеризации)" id="infra-cause3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="460" y="410" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="infra-sub4" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1565C0;endFill=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="440" as="sourcePoint" />
+            <mxPoint x="740" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="Нет облачной&#xa;инфраструктуры" id="infra-cause4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="510" y="470" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="infra-sub5" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1565C0;endFill=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="480" as="sourcePoint" />
+            <mxPoint x="780" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="Нет балансировщиков&#xa;нагрузки" id="infra-cause5">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="550" y="530" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="software-bone" value="" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#2E7D32;endFill=1;endSize=8;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="950" y="200" as="sourcePoint" />
+            <mxPoint x="1150" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="2. ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ" id="software-label">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=#E8F5E9;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#2E7D32;" parent="1" vertex="1">
+            <mxGeometry x="790" y="150" width="220" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="1C в файловом режиме&#xa;(не клиент-сервер)" id="software-cause1">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="810" y="220" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Excel как БД&#xa;(нет ACID)" id="software-cause2">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="830" y="280" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="TCP/IP + OLE&#xa;(устаревшие)" id="software-cause3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="860" y="340" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет API&#xa;(только файлы)" id="software-cause4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="890" y="400" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Монолитная&#xa;архитектура" id="software-cause5">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="910" y="460" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="integration-bone" value="" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#F57C00;endFill=1;endSize=8;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1200" y="150" as="sourcePoint" />
+            <mxPoint x="1320" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="3. ИНТЕГРАЦИЯ" id="integration-label">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=#FFF3E0;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#F57C00;" parent="1" vertex="1">
+            <mxGeometry x="1120" y="95" width="160" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет API для&#xa;лаборатории" id="integration-cause1">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57C00;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1060" y="160" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Email вместо API&#xa;(незашифрованный)" id="integration-cause2">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57C00;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1070" y="220" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет мобильного&#xa;приложения" id="integration-cause3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57C00;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1090" y="285" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет webhooks" id="integration-cause4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57C00;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1110" y="340" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Синхронный обмен&#xa;(нет очередей)" id="integration-cause5">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#F57C00;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1120" y="400" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="personnel-bone" value="" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#6A1B9A;endFill=1;endSize=8;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="1100" as="sourcePoint" />
+            <mxPoint x="900" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="4. ПЕРСОНАЛ" id="personnel-label">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=#F3E5F5;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#6A1B9A;" parent="1" vertex="1">
+            <mxGeometry x="400" y="1125" width="160" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Малый IT-отдел&#xa;(3 специалиста)" id="personnel-cause1">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="590" y="810" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет DevOps&#xa;инженера" id="personnel-cause2">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="540" y="860" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет опыта с&#xa;микросервисами" id="personnel-cause3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="490" y="910" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Сотрудники привыкли&#xa;к ручной работе" id="personnel-cause4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="440" y="960" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="personnel-sub5" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#6A1B9A;endFill=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="920" as="sourcePoint" />
+            <mxPoint x="780" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="Обучение потребуется&#xa;(новые технологии)" id="personnel-cause5">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="380" y="1010" width="140" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="processes-bone" value="" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#D32F2F;endFill=1;endSize=8;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="950" y="1200" as="sourcePoint" />
+            <mxPoint x="1150" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="5. ПРОЦЕССЫ" id="processes-label">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=#FFEBEE;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#D32F2F;" parent="1" vertex="1">
+            <mxGeometry x="830" y="1210" width="160" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Ручные процессы&#xa;(нет автоматизации)" id="processes-cause1">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D32F2F;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="820" y="1115" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет CI/CD" id="processes-cause2">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D32F2F;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="860" y="1060" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Двойной учёт данных&#xa;(Excel + 1C)" id="processes-cause3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D32F2F;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="880" y="1010" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет аудита&#xa;действий" id="processes-cause4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D32F2F;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="900" y="960" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет стратегии&#xa;тестирования" id="processes-cause5">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D32F2F;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="920" y="900" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="data-bone" value="" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#0097A7;endFill=1;endSize=8;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1200" y="1250" as="sourcePoint" />
+            <mxPoint x="1320" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="6. ДАННЫЕ" id="data-label">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=#E0F7FA;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#0097A7;" parent="1" vertex="1">
+            <mxGeometry x="1050" y="1260" width="160" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ФИО в названиях&#xa;папок (утечка ПДн)" id="data-cause1">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0097A7;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1070" y="1195" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет схемы БД&#xa;(только файлы)" id="data-cause2">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0097A7;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1080" y="1145" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Несогласованные&#xa;данные (Excel vs 1C)" id="data-cause3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0097A7;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1100" y="1100" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Большой объём&#xa;legacy данных" id="data-cause4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0097A7;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1110" y="1050" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет валидации&#xa;данных" id="data-cause5">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0097A7;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1120" y="1000" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="security-bone" value="" style="endArrow=block;html=1;strokeWidth=3;strokeColor=#C62828;endFill=1;endSize=8;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1350" y="1300" as="sourcePoint" />
+            <mxPoint x="1400" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="7. БЕЗОПАСНОСТЬ" id="security-label">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=#FFEBEE;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#C62828;" parent="1" vertex="1">
+            <mxGeometry x="1260" y="1310" width="160" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет шифрования&#xa;данных" id="security-cause1">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1230" y="1195" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет RBAC&#xa;(только AD auth)" id="security-cause2">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1230" y="1145" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Доступ ко всем&#xa;файлам (insider risk)" id="security-cause3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1240" y="1100" width="120" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Нет DLP&#xa;(USB, email)" id="security-cause4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1250" y="1050" width="110" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Рост количества&#xa;сотрудников" id="security-cause5">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=5;" parent="1" vertex="1">
+            <mxGeometry x="1260" y="1000" width="100" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Диаграмма Исикавы: Узкие места при миграции от файлового монолита к микросервисам" id="title">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;fontColor=#000000;" parent="1" vertex="1">
+            <mxGeometry x="400" y="50" width="1000" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Категории:" id="legend-title">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;fontColor=#000000;" parent="1" vertex="1">
+            <mxGeometry x="50" y="100" width="120" height="30" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="1. Инфраструктура    2. Программное обеспечение    3. Интеграция" id="legend-top">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#000000;" parent="1" vertex="1">
+            <mxGeometry x="50" y="130" width="500" height="20" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="4. Персонал    5. Процессы    6. Данные    7. Безопасность" id="legend-bottom">
+          <mxCell style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#000000;" parent="1" vertex="1">
+            <mxGeometry x="50" y="150" width="500" height="20" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,172 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram name="DFD-06 Учёт ТМЦ" id="dfd-warehouse">
+    <mxGraphModel dx="1426" dy="791" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title-6" value="DFD 6: Процесс учёта товарно-материальных ценностей (AS-IS)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="20" width="1000" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-warehouse" value="Сотрудник&#xa;склада" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6C8EBF;strokeColor=#314B5F;fontColor=#ffffff;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="50" y="190" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-6-1" value="6.1&#xa;Приёмка ТМЦ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=11;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="290" y="150" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-6-2" value="6.2&#xa;Списание ТМЦ&#xa;(использование)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=11;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="300" y="290" width="130" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-6-3" value="6.3&#xa;Синхронизация&#xa;с бухгалтерией" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=11;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="580" y="200" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ds-1c-trade" value="DS9: 1С:Торговля и склад&#xa;(База данных ТМЦ в файловом режиме)" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="550" y="400" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ds-1c-acc" value="DS7: 1С:Бухгалтерия предприятия&#xa;(Интеграция через OLE)" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="900" y="205" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-supplier" value="Поставщик" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="50" y="85" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-doctor" value="Медицинский&#xa;специалист" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6C8EBF;strokeColor=#314B5F;fontColor=#ffffff;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="60" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-1" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="ext-supplier" target="proc-6-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-1-label" value="Поставка ТМЦ,&#xa;накладная" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="220" y="80" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-2" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="ext-warehouse" target="proc-6-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-2-label" value="Проверка и&#xa;регистрация" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="200" y="155" width="80" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-3" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="ext-warehouse" target="proc-6-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-3-label" value="Списание при выдаче" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="200" y="300" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-4" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;dashed=1;" parent="1" source="ext-doctor" target="proc-6-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-4-label" value="Запрос на выдачу&#xa;материалов/оборудования" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="140" y="345" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-5" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.393;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="proc-6-1" target="ds-1c-trade" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="600" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-5-label" value="Регистрация прихода:&#xa;наименование, кол-во,&#xa;цена, поставщик" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="450" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-6" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" parent="1" source="proc-6-2" target="ds-1c-trade" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-6-label" value="Регистрация расхода:&#xa;наименование, кол-во,&#xa;получатель (ФИО врача)" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="290" y="440" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-7" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" parent="1" source="ds-1c-trade" target="proc-6-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-7-label" value="Данные о движении ТМЦ" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="675" y="330" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-8" value="" style="endArrow=classic;html=1;strokeColor=#CC6600;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="proc-6-3" target="ds-1c-acc" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-8-label" value="Синхронизация через OLE:&#xa;остатки, приход, расход,&#xa;стоимость" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="745" y="210" width="145" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-9" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" parent="1" source="ds-1c-trade" target="ext-warehouse" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="110" y="435" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-9-label" value="Просмотр остатков" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="200" y="510" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="problems-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6E6;strokeColor=#CC0000;dashed=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="550" width="1100" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="problems-title" value="🔴 ПРОБЛЕМЫ БЕЗОПАСНОСТИ В ПРОЦЕССЕ" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#CC0000" parent="1" vertex="1">
+          <mxGeometry x="50" y="560" width="400" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-1" value="❌ Хранение ФИО врачей при списании ТМЦ - связь медицинских данных с конкретными специалистами" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="60" y="595" width="500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-2" value="❌ Файловый режим 1С:Торговля - проблемы с многопользовательским доступом при расширении штата" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="60" y="630" width="500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-3" value="❌ Интеграция через OLE между двумя 1С - устаревшая технология, сложность поддержки" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="60" y="665" width="500" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-4" value="❌ Отсутствие логирования - невозможно отследить кто и когда выдавал ТМЦ" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="60" y="695" width="500" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-5" value="❌ Данные о поставщиках (контакты, цены, договоры) хранятся в незашифрованном виде" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="60" y="725" width="500" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-6" value="❌ Сотрудник склада имеет доступ к данным о стоимости всех ТМЦ - возможность злоупотреблений" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="60" y="755" width="500" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-7" value="⚠️ Низкий приоритет: Данные склада не содержат критичных ПДн, но являются коммерческой тайной" style="text;html=1;strokeColor=none;fillColor=#FFF4E6;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=3" parent="1" vertex="1">
+          <mxGeometry x="580" y="595" width="540" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-8" value="❌ При открытии 5 филиалов потребуется централизованная система учёта ТМЦ" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="580" y="630" width="540" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-9" value="❌ Возможность мануального изменения данных о ТМЦ без следов - риск хищений" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="580" y="660" width="540" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-10" value="❌ Отсутствие backup стратегии для складского учёта - риск потери данных о дорогостоящем оборудовании" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="580" y="690" width="540" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="classification-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F3FF;strokeColor=#0066CC;dashed=1;" parent="1" vertex="1">
+          <mxGeometry x="900" y="80" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="classification-title" value="КОНФИДЕНЦИАЛЬНЫЕ ДАННЫЕ" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#0066CC" parent="1" vertex="1">
+          <mxGeometry x="900" y="85" width="240" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="data-commercial" value="🟡 Коммерческая тайна:&#xa;• Данные поставщиков&#xa;• Цены закупки&#xa;• Остатки ТМЦ" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="915" y="120" width="210" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+
+
+
